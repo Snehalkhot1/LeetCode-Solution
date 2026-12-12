@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0027-remove-element](https://github.com/Snehalkhot1/LeetCode-Solution/tree/master/0027-remove-element) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Snehalkhot1/LeetCode-Solution/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Snehalkhot1/LeetCode-Solution/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Snehalkhot1/LeetCode-Solution/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Two Pointers
@@ -17,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/Snehalkhot1/LeetCode-Solution/tree/master/0067-add-binary) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Snehalkhot1/LeetCode-Solution/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## String
 |  |
 | ------- |
@@ -74,4 +76,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Snehalkhot1/LeetCode-Solution/tree/master/3841-palindromic-path-queries-in-a-tree) |
+## Greedy
+|  |
+| ------- |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Snehalkhot1/LeetCode-Solution/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+## Sorting
+|  |
+| ------- |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Snehalkhot1/LeetCode-Solution/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 <!---LeetCode Topics End-->
