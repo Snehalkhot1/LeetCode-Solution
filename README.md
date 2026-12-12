@@ -36,20 +36,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0101-symmetric-tree](https://github.com/Snehalkhot1/LeetCode-Solution/tree/master/0101-symmetric-tree) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/Snehalkhot1/LeetCode-Solution/tree/master/0104-maximum-depth-of-binary-tree) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Snehalkhot1/LeetCode-Solution/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0101-symmetric-tree](https://github.com/Snehalkhot1/LeetCode-Solution/tree/master/0101-symmetric-tree) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/Snehalkhot1/LeetCode-Solution/tree/master/0104-maximum-depth-of-binary-tree) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Snehalkhot1/LeetCode-Solution/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0101-symmetric-tree](https://github.com/Snehalkhot1/LeetCode-Solution/tree/master/0101-symmetric-tree) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/Snehalkhot1/LeetCode-Solution/tree/master/0104-maximum-depth-of-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0101-symmetric-tree](https://github.com/Snehalkhot1/LeetCode-Solution/tree/master/0101-symmetric-tree) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/Snehalkhot1/LeetCode-Solution/tree/master/0104-maximum-depth-of-binary-tree) |
 ## Dynamic Programming
 |  |
 | ------- |
